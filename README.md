@@ -63,7 +63,7 @@
 | :--- | :--- | :--- | :--- |
 | **[quark-drive-lite](https://github.com/BOMODCN/quark-drive-lite)** | 极致轻量的夸克网盘跨平台客户端：高速直连、外链导入、免转存下载、零广告 | `Tauri 2` `Rust` | Fork · AGPL-3.0 |
 | **[Windows-Edition-Upgrade](https://github.com/BOMODCN/Windows-Edition-Upgrade)** | Windows 10 / 11 / Server 就地升级与版本切换工具，无损跨版本升级 | `C#` `WinUI 3` `BAT` | EXE + BAT 双版本 |
-| **[hardware-detector](https://github.com/BOMODCN/hardware-detector)** | AI 电脑体检：一键检测硬件配置，评估本地部署 AI 应用的能力并给出升级建议 | `HTML/JS` `Python` | 🔒 私有仓库 |
+| **hardware-detector** | AI 电脑体检：一键检测硬件配置，评估本地部署 AI 应用的能力并给出升级建议 | `HTML/JS` `Python` | 🔒 私有仓库（暂不公开） |
 
 ### 🧱 Minecraft 模组
 
@@ -100,7 +100,7 @@
 | 2 | [AUTOcall](https://github.com/BOMODCN/AUTOcall) | 安卓批量拨打电话系统 | Kotlin |
 | 3 | [EchoMusicPluginst](https://github.com/BOMODCN/EchoMusicPluginst) | EchoMusic 非官方猎奇插件源 | JavaScript |
 | 4 | [GTL-Skyline-Wonders](https://github.com/BOMODCN/GTL-Skyline-Wonders) | GTL 格雷科技休闲版巨构奇观附属模组 | Java |
-| 5 | [hardware-detector](https://github.com/BOMODCN/hardware-detector) | AI 电脑硬件体检与升级建议 🔒 | HTML / Python |
+| 5 | hardware-detector 🔒 | AI 电脑硬件体检与升级建议（私有仓库） | HTML / Python |
 | 6 | [HarmonyOS-AUTOcall](https://github.com/BOMODCN/HarmonyOS-AUTOcall) | 批量拨号系统的鸿蒙移植版 | ArkTS |
 | 7 | [HarmonyOS-McCraftLaucher](https://github.com/BOMODCN/HarmonyOS-McCraftLaucher) | 鸿蒙 NEXT 原生 Minecraft 启动器 | C++ |
 | 8 | [LoliPickaxe](https://github.com/BOMODCN/LoliPickaxe) | LoliPickaxe 1.20.1 Forge 移植版 | Java |
